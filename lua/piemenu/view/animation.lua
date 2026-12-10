@@ -1,5 +1,5 @@
 local vim = vim
-local uv = vim.loop or vim.uv
+local uv = vim.uv
 local hrtime = uv.hrtime
 
 local Animation = {}
